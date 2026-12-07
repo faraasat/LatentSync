@@ -1,0 +1,15 @@
+{
+ "id": "farasatali/latentsync-ft-gpu",
+ "title": "latentsync-ft-gpu",
+ "code_file": "main.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "archithareddyp/hdtf-clips-train-wav2lip"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
