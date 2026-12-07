@@ -17,8 +17,9 @@ This branch adds a `research/` folder on top of upstream LatentSync. Upstream co
 
 ## Findings so far
 
-- Head-only training collapses lip sync. LoRA on late self-attention layers and BitFit hold sync at the baseline level. None of the variants tried so far beats the base model.
-- Round 2 results are pending and will be added when the evaluation finishes.
+- Head-only training collapses lip sync, including with longer training (LSE-C 0.4 to 1.0 against 6.10 for the base model).
+- Round 1: LoRA on late self-attention layers and BitFit hold sync at the baseline level (LSE-C 6.25 and 6.33).
+- Round 2: three LoRA variants scored above the base model on all three demo clips (mean LSE-C 6.6 to 6.7 against 6.10; LSE-D 7.7 to 7.8 against 8.22). This is 3 clips and one seed, so it is a lead and not a confirmed improvement. See `docs/latentsync-tpu-sweep2-eval-2026-12-08.md`.
 
 ## Notes
 
