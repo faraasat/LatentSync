@@ -1,0 +1,17 @@
+{
+ "id": "farasatali/latentsync-confirm-eval",
+ "title": "latentsync-confirm-eval",
+ "code_file": "main.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "archithareddyp/hdtf-clips-train-wav2lip"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "farasatali/latentsync-tpu-sweep2"
+ ]
+}
