@@ -1,0 +1,5 @@
+config,clip,sync_conf,lse_d,sec,white_out,white_src,white_excess,white_frames,teeth_detail_ratio,teeth_detail_low,sharp_ratio,psnr_src,lpips_src
+base20,d7,9.29,6.04,745.74,0.0,0.0,0.0,0.0,0.98,0.0,,31.73,0.03
+combo_mixed,d7,9.47,5.94,340.03,0.0,0.0,0.0,0.0,0.96,0.0,0.99,23.35,0.06
+base20,d8,9.53,5.69,746.18,0.0,0.0,0.0,0.0,0.99,0.0,,37.59,0.02
+combo_mixed,d8,9.40,5.86,340.82,0.0,0.0,0.0,0.0,0.97,0.0,0.93,24.46,0.04

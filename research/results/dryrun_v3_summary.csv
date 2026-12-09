@@ -1,0 +1,13 @@
+cfg,clip,config,deepcache,err,ok,peak_gb,sec,steps,sync_conf,unet_params_m
+1.5,demo1,base_s20_cfg1.5,0,,True,11.046300888061523,1291.084046125412,20,8.42,1267.099844
+1.5,demo2,base_s20_cfg1.5,0,,True,11.429235458374023,2651.075306415558,20,6.31,1267.099844
+1.5,demo3,base_s20_cfg1.5,0,,True,11.375890731811523,2464.833135843277,20,7.18,1267.099844
+1.5,demo1,s10_cfg1.5,0,,True,11.046300888061523,743.2614924907684,10,8.4,1267.099844
+1.5,demo2,s10_cfg1.5,0,,True,11.423757553100586,1531.0051674842834,10,6.12,1267.099844
+1.5,demo3,s10_cfg1.5,0,,True,11.375890731811523,1433.1130902767181,10,7.09,1267.099844
+1.5,demo1,s20_dc3,3,"ch, and 5.67 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables) ",False,,,20,,
+1.5,demo2,s20_dc3,3,"ch, and 5.62 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables) ",False,,,20,,
+1.5,demo3,s20_dc3,3,"ch, and 5.80 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables) ",False,,,20,,
+1.0,demo1,s20_cfg1.0,0,,True,11.041662216186523,756.9811973571777,20,6.42,1267.099844
+1.0,demo2,s20_cfg1.0,0,,True,11.419118881225586,1549.0636324882507,20,3.87,1267.099844
+1.0,demo3,s20_cfg1.0,0,,True,11.376729965209961,1450.9294426441193,20,5.53,1267.099844

@@ -1,0 +1,5 @@
+config,clip,seed,sync_conf,lse_d,sec,size_mb,peak_gb,unet_params_m,psnr_src
+combo,demo1,11,8.140,7.102,360.3,1212.0,7.74,1267.1,41.21
+combo_svd90,demo1,11,8.762,6.442,361.8,1147.7,7.69,1199.3,39.84
+combo_svd70,demo1,11,8.458,6.483,353.9,1018.3,7.56,1063.7,39.45
+combo_svd50,demo1,11,7.423,7.403,333.6,889.1,7.43,928.3,39.82

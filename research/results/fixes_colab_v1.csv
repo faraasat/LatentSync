@@ -1,0 +1,7 @@
+config,clip,seed,sync_conf,lse_d,sec,sharp_ratio_vs_base,lpips_vs_base,psnr_vs_base,white_out,white_src,note
+base20,demo1,11,7.4868,7.8505,744.38,,,,,,baseline (white metric not computed: ran before the metric existed)
+combo,demo1,11,8.1399,7.1021,358.65,0.6386,0.0104,44.6194,,,10 steps + W8 + crop16 (white metric not computed)
+base20_vae32,demo1,11,,,,,,,,,FAILED: my fp32-VAE patch passed fp16 images to an fp32 encoder; fixed in code, not rerun
+base20_clamp4,demo1,11,7.6859,7.6974,740.73,0.5700,0.0100,44.981,0.0,0.0,latent clamp +-4 each step
+base20_cfg10,demo1,11,5.0055,10.3471,454.34,0.4989,0.0105,44.8811,0.0,0.0,CFG 1.0 instead of 1.5 (no CFG batch)
+# teeth-detail (edge energy in bright low-saturation pixels, output/source; demo1 seed 11): base20 0.912 (135 frames), base20_clamp4 1.063 (150), base20_cfg10 0.896 (127); teeth_detail_low (frames <0.5) = 0.0 for all. white_excess = 0.0 for all. Neither metric flags demo1.
